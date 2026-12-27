@@ -1,0 +1,53 @@
+public class TesteDeConhecimento_4 {
+    static void main(String[] args) {
+        String nome = "Lucas";
+        int idade = 23;
+        double salarioAnual = 29000;
+        int experiencia = 2;
+        boolean ensinoSuperior = true;
+
+        System.out.println("---Análise---");
+        if (idade >= 18) {
+            System.out.println("Ótimo, continue");
+        } else {
+            System.out.println("Processo negado.");
+        }
+
+        System.out.println("Agora diga sobre sua Experiência: ");
+
+        if (experiencia >= 2) {
+            System.out.println("Candidato experiente");
+        } else {
+            System.out.println("Candidato iniciante");
+        }
+
+        System.out.println("Possui ensino superior? ");
+        if (ensinoSuperior = true){
+            System.out.println("Ótimo!");
+        } else {
+            System.out.println("Processo negado.");
+        }
+
+        double salarioPretendido = 35000;
+        System.out.println("Qual sua pretensão salarial? ");
+        if (salarioPretendido <= 35000) {
+            System.out.println("Ótimo");
+        } else if (salarioPretendido > 35000 && salarioPretendido < 40000) {
+            System.out.println("A combinar");
+        } else {
+            System.out.println("Processo negado.");
+        }
+
+        String resultadoBom = "Aprovado";
+        String resultadoRuim = "Não aprovado";
+
+        System.out.println("Resultado final: ");
+        System.out.println(nome);
+        System.out.println(idade);
+        System.out.println(experiencia);
+        System.out.println("Ensino superior? "+ ensinoSuperior);
+        System.out.println(salarioPretendido);
+        System.out.println(resultadoBom);
+
+    }
+}
